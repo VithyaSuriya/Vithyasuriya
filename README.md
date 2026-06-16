@@ -1,82 +1,112 @@
-# Hi 👋 I'm Vithya Suriya
+<h1 align="center">Hi 👋, I'm Vithya Suriya</h1>
+<h3 align="center">🚀 Full Stack JavaScript Developer | Building Real-World Web Applications</h3>
 
-🚀 Full Stack JavaScript Developer
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F7FF&center=true&vCenter=true&width=435&lines=Full+Stack+JS+Developer;MERN+Stack+Enthusiast;Turning+Ideas+into+Applications" alt="Typing SVG" />
+</p>
 
-💻 Passionate about building modern, responsive, and scalable web applications.
-
-🌱 Currently Learning
-
-* Advanced JavaScript (ES6+)
-* React.js
-* Node.js
-* Express.js
-* MongoDB
-* REST APIs
+---
 
 ## 🛠️ Tech Stack
 
 ### Frontend
-
-* HTML5
-* CSS3
-* JavaScript (ES6+)
-* React.js
-* Bootstrap
-* Tailwind CSS
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 ### Backend
-
-* Node.js
-* Express.js
-* REST APIs
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 
 ### Database
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 
-* MongoDB
-* MySQL
+### Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-### Tools & Technologies
-
-* Git
-* GitHub
-* VS Code
-* Postman
-* Chrome DevTools
+---
 
 ## 📂 Featured Projects
 
-### Employee Management System
+### 📝 [smart-summaries](https://github.com/VithyaSuriya/smart-summaries)
+> AI-powered smart summary generator application.
 
-Full-stack application for managing employee records with CRUD operations and database integration.
+- ✅ Summarizes content using intelligent processing
+- ✅ Clean and minimal UI
+- ✅ Built with JavaScript
 
-### Student Record Management
+---
 
-Web application to create, update, and manage student information efficiently.
+### 📚 [Mybrary](https://github.com/VithyaSuriya/Mybrary)
+> A library management web application.
 
-### Weather App
+- ✅ Add, manage, and track books
+- ✅ Author management with relational data
+- ✅ Built with JavaScript (Node.js + Express)
 
-Real-time weather forecasting application using external APIs and JavaScript.
+---
 
-### To-Do List App
+### 🎓 [student-record](https://github.com/VithyaSuriya/student-record)
+> Web application to manage and track student information.
 
-Task management application with Local Storage support and responsive UI.
+- ✅ Full CRUD operations for student data
+- ✅ Clean form UI with validation
+- ✅ Built with JavaScript
 
-### E-Commerce Website
+---
 
-Online shopping platform with product listings, cart management, and user authentication.
+### 👤 [User-Module](https://github.com/VithyaSuriya/User-Module)
+> User management module with TypeScript.
+
+- ✅ User registration, login, and profile management
+- ✅ Built with TypeScript for type safety
+- ✅ Modular and scalable structure
+
+---
+
+### 🔧 [Crud-Opertaions](https://github.com/VithyaSuriya/Crud-Opertaions)
+> Core CRUD operations implementation.
+
+- ✅ Create, Read, Update, Delete operations
+- ✅ REST API with JavaScript
+- ✅ Clean backend structure
+
+---
+
+### 🌐 [Front-End](https://github.com/VithyaSuriya/Front-End)
+> Frontend development practice projects.
+
+- ✅ Responsive UI components
+- ✅ HTML5, CSS3, JavaScript
+- ✅ Modern design patterns
+
+---
 
 ## 📈 Current Goals
 
-* Building Full Stack MERN Applications
-* Mastering React.js and Node.js
-* Learning Authentication & Authorization (JWT)
-* Contributing to Open Source Projects
+- 🔨 Building Full Stack MERN Applications
+- ⚛️ Mastering React.js & Node.js
+- 🔐 Learning JWT Authentication & Authorization
+- 🌍 Contributing to Open Source Projects
 
-## 🏆 GitHub Highlights
+---
 
-* Consistent Daily Coding
-* Full Stack Web Development Projects
-* Continuous Learning & Problem Solving
+## 📬 Connect With Me
 
+<p align="left">
+  <a href="https://github.com/VithyaSuriya" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
-⭐ "Turning ideas into real-world web applications."
+---
+
+<p align="center">⭐ <i>"Turning ideas into real-world web applications."</i> ⭐</p>
